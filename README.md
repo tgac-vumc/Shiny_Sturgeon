@@ -8,7 +8,6 @@ Shiny-Sturgeon watches a MinKNOW run folder as it fills up during sequencing, an
 
 > **Research use only.** This tool orchestrates existing classification software (Sturgeon / sturgeon-v2) and visualizes its output — it does not itself perform or validate any diagnostic classification. It has not been independently validated as a clinical decision-support device. Always cross-check results against your institution's standard pipeline before using them to inform patient care.
 >
-> The [Sturgeon V2 preprint](https://doi.org/10.64898/2026.10.19.26365910) describes the *classifier* as clinically applicable. That does not extend to this app: the live pipeline around the classifier (file handling, cumulative re-aggregation, plotting) has not been validated as a whole.
 
 ![The Live Run tab with synthetic demo data](docs/live-run-demo.png)
 
